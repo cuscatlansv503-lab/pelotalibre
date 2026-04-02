@@ -1,0 +1,198 @@
+{
+  "días": [
+    {
+      "fecha": "Miércoles 01 de Abril 2026",
+      "titulo": "Agenda Deportiva",
+      "eventos": [
+        {
+          "titulo": "Copa de Primera: Rubio Ñú vs Guaraní",
+          "clase": "PY",
+          "hora": "16:30",
+          "canales": [
+            {
+              "nombre": "Fanatiz",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1mYW5hdGl6MQ=="
+            }
+          ]
+        },
+        {
+          "titulo": "Copa Argentina: Defensa y Justicia vs Chaco For Ever",
+          "clase": "AR",
+          "hora": "17:00",
+          "canales": [
+            {
+              "nombre": "TyC Sports",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT10eWNzcG9ydHM="
+            }
+          ],
+          "is_live": true
+        },
+        {
+          "titulo": "Brasilão: Botafogo vs Mirassol",
+          "clase": "BRA",
+          "hora": "17:30",
+          "canales": [
+            {
+              "nombre": "Premiere 1 BR",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1wcmVtaWVyZTE="
+            },
+            {
+              "nombre": "Fanatiz",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1mYW5hdGl6Mg=="
+            }
+          ]
+        },
+        {
+          "titulo": "Brasileirão: Internacional vs São Paulo",
+          "clase": "BRA",
+          "hora": "17:30",
+          "canales": [
+            {
+              "nombre": "Premiere 2 BR",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1wcmVtaWVyZTI="
+            },
+            {
+              "nombre": "Fanatiz",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1mYW5hdGl6Mw=="
+            }
+          ]
+        },
+        {
+          "titulo": "Brasileirão: Cruzeiro vs Vitória",
+          "clase": "BRA",
+          "hora": "18:00",
+          "canales": [
+            {
+              "nombre": "Premiere 3 BR",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1wcmVtaWVyZTM="
+            },
+            {
+              "nombre": "Fanatiz",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1mYW5hdGl6NA=="
+            }
+          ]
+        },
+        {
+          "titulo": "Brasileirão: Bahía vs Atlético-PR",
+          "clase": "BRA",
+          "hora": "18:00",
+          "canales": [
+            {
+              "nombre": "Fanatiz",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1mYW5hdGl6NQ=="
+            }
+          ]
+        },
+        {
+          "titulo": "Liga Profesional: Lanús vs Platense",
+          "clase": "AR",
+          "hora": "18:00",
+          "canales": [
+            {
+              "nombre": "TNT Sports Argentina",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT10bnRzcG9ydHM="
+            },
+            {
+              "nombre": "Fanatiz",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1mYW5hdGl6Ng=="
+            }
+          ],
+          "is_live": true
+        },
+        {
+          "titulo": "Brasileirão: Coritiba vs Vasco da Gama",
+          "clase": "BRA",
+          "hora": "18:30",
+          "canales": [
+            {
+              "nombre": "Fanatiz",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1mYW5hdGl6Nw=="
+            }
+          ]
+        },
+        {
+          "titulo": "Liga BetPlay: Santa Fe vs Llaneros",
+          "clase": "COL",
+          "hora": "18:30",
+          "canales": [
+            {
+              "nombre": "Win Sports +",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT13aW5wbHVz"
+            },
+            {
+              "nombre": "Gana Deportes + (Op2)",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT13aW5wbHVzMg=="
+            }
+          ]
+        },
+        {
+          "titulo": "Copa de Primera: Sportivo Trinidense vs Olimpia",
+          "clase": "PY",
+          "hora": "18:30",
+          "canales": [
+            {
+              "nombre": "Fanatiz",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1mYW5hdGl6OA=="
+            }
+          ]
+        },
+        {
+          "titulo": "Copa Argentina: Instituto vs Atlanta",
+          "clase": "AR",
+          "hora": "19:15",
+          "canales": [
+            {
+              "nombre": "TyC Sports",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT10eWNzcG9ydHM="
+            }
+          ]
+        },
+        {
+          "titulo": "Brasileirão: Fluminense vs Corinthians",
+          "clase": "BRA",
+          "hora": "19:30",
+          "canales": [
+            {
+              "nombre": "Fanatiz",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT1mYW5hdGl6OQ=="
+            }
+          ]
+        },
+        {
+          "titulo": "Liga BetPlay: Atlético Nacional vs CFacuta Deportivo",
+          "clase": "COL",
+          "hora": "20:30",
+          "canales": [
+            {
+              "nombre": "Win Sports +",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT13aW5wbHVz"
+            },
+            {
+              "nombre": "Gana Deportes + (Op2)",
+              "calidad": " 720p",
+              "url": "/eventos.html?r=aHR0cHM6Ly9za3lsaXZlZnUuY29tL2xpdmUucGhwP3N0cmVhbT13aW5wbHVzMg=="
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
